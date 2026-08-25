@@ -1,0 +1,15 @@
+.container {
+  width: 100%;
+  height: 50px;
+  margin-block: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  &.model1 {
+    border: var(--borderThin);
+    border-radius: 10px;
+    background-color: white;
+  }
+
+}

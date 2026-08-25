@@ -1,0 +1,40 @@
+
+
+.TadBtnsContainer {
+  display: flex;
+  flex-wrap: nowrap;
+  border-bottom: var(--borderThin);
+  width: auto;
+  overflow: auto;
+  min-width: 150px;
+  max-width: 90vw;
+
+  @media (max-width: 425px) {
+    max-height: 45px;
+  }
+}
+
+.TabBtn {
+  padding: 12px 28px;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-size: 16px;
+  font-weight: 500;
+  color: #4a4a6a;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+
+
+  &:hover {
+    color: var(--primary-blue2);
+    background: rgba(41, 96, 204, 0.04);
+  }
+
+  &.selected {
+    color: var(--primary-blue2);
+    border-bottom-color: var(--primary-blue2);
+    background: rgba(41, 96, 204, 0.06);
+  }
+}

@@ -1,0 +1,37 @@
+.wrapper {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  z-index: var(--Notification-Z-index);
+}
+.notificationList {
+  min-width: 150px;
+  max-width: 30vw;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  left: -50%;
+}
+.notification {
+  display: flex;
+  width: 100%;
+  min-height: 40px;
+  margin-block: 2px;
+  padding: 4px;
+  background-color: rgba(52, 173, 52, 0.277);
+  border: 1px solid rgba(0, 0, 0, 0.277);
+  border-radius: 10px;
+
+  button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  p {
+    flex: 6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

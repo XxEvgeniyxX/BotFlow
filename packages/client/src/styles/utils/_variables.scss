@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+:root {
+  --font-family: "Inter", -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --primary-blue: rgb(47, 112, 241);
+  --primary-blue2: rgb(41, 96, 204);
+  --bg-main: rgb(248, 248, 248);
+  --bg-dark: #0f0f1a;
+  --text-primary: rgb(30, 30, 30);
+  --text-primary2: #1a1a2e;
+  --text-secondary: #4a4a6a;
+  --text-error: rgb(220, 50, 50);
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 30px rgba(41, 96, 204, 0.15);
+  --color-button-border3: rgb(180, 180, 180);
+  --color-border-default: rgb(235, 235, 235);
+  --color-border-hover: rgb(210, 210, 210);
+  --borderThin: 1px solid rgb(235, 235, 235);
+  --borderThin-Medium: 2px solid rgb(235, 235, 235);
+  --skeleton-background: linear-gradient(90deg, #ebebeb 25%, #d4d4d4 50%, #ebebeb 75%);
+
+  --color-subtitle: rgb(80, 80, 80);
+  --color-close-bg: transparent;
+  --color-close-bg-hover: rgb(245, 245, 245);
+  --color-close-text: rgb(100, 100, 100);
+  --color-close-border: rgb(220, 220, 220);
+  --colorText2: rgb(136, 136, 136);
+
+  --input-focus-shadow: 0 0 0 4px rgba(47, 112, 241, 0.15);
+  --input-radius: 12px;
+  --input-padding: 14px 16px;
+  --input-font-size: 15px;
+
+
+  --Tooltip-Z-index: 100;
+  --Select-Z-index: 200;
+  --NavPanelBloker-Z-index: 299;
+  --NavPanel-Z-index: 300;
+  --BurgerButton-Z-index: 301;
+  --ModalWindow-Z-index: 1000;
+  --Notification-Z-index: 2000;
+}

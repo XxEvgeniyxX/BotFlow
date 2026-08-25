@@ -1,0 +1,58 @@
+.modalContent {
+  @include modalContent;
+  gap: 0;
+}
+.title {
+  @include modalTitle_1;
+}
+.buttons {
+  @include modalButtons;
+  border: none;
+  padding-top: 0;
+}
+.subTitle {
+  @include modalSubTitle;
+  text-wrap: nowrap;
+}
+
+.ChannelSelector {
+  width: 250px;
+  margin-right: 40px;
+}
+.Radio {
+  margin-top: 10px;
+  width: 400px;
+}
+.settingsWrapper {
+  margin-block: 15px;
+}
+.settings {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+
+  & > div {
+    padding-block: 8px;
+    border-bottom: var(--borderThin);
+
+    &:last-child {
+      padding-bottom: 30px;
+    }
+  }
+}
+
+.red {
+  color: rgb(255, 63, 63);
+}
+.green {
+  color: rgb(18, 192, 21);
+}
+.channelInfoBlock {
+  display: flex;
+  height: 90px;
+  align-items: center;
+}
+.icon {
+  height: 100%;
+  width: auto;
+}

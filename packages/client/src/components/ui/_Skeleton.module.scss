@@ -1,0 +1,57 @@
+.wrapperType1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+
+    div:first-child {
+        height: 30px;
+        margin-top: 20px;
+    }
+    div:nth-child(2) {
+        margin-top: 10px;
+        margin-bottom: 20px;
+        height: 40px;
+        width: 100px;
+    }
+    div:nth-child(n+3) {
+        margin-top: 5px;
+        height: 40px;
+        width: 100%;
+    }
+}
+.wrapperType2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+
+    div:first-child {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        height: 50px;
+        width: 150px;
+    }
+    div:nth-child(n+2) {
+        margin-top: 5px;
+        height: 40px;
+        width: 100%;
+    }
+}
+
+
+.skeleton {
+  width: 200px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--skeleton-background);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite, fadeIn 0.6s ease forwards;
+}
+
+@keyframes shimmer {
+  0% { background-position: -100% 0; }
+  100% { background-position: 100% 0; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

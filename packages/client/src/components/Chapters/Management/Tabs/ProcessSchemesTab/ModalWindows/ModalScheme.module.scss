@@ -1,0 +1,80 @@
+.modalContent {
+  @include modalContent;
+  max-width: 600px;
+  gap: 0px;
+
+  .channelInfoBlock {
+    display: flex;
+    margin-top: 10px;
+    align-items: center;
+    gap: 10px;
+  }
+  .icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.title {
+  @include modalTitle_1;
+  margin-bottom: 20px
+}
+
+.subtitle {
+  @include modalSubTitle;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.input {
+  width: 100%;
+  border-radius: var(--input-radius);
+  padding: var(--input-padding);
+  font-size: var(--input-font-size);
+  background-color: white;
+  border: 2px solid rgb(225, 225, 225);
+  transition: all 0.2s ease;
+  text-align: left;
+
+  &:focus {
+    border-color: var(--primary-blue);
+    box-shadow: var(--input-focus-shadow);
+    outline: none;
+  }
+
+  &:hover:not(:disabled):not(:focus) {
+    border-color: var(--color-button-border3);
+  }
+
+  &::placeholder {
+    color: rgb(170, 170, 170);
+    font-weight: 400;
+  }
+}
+
+.buttons {
+  @include modalButtons;
+  margin-top: 10px
+}
+
+// Адаптивность
+@media (max-width: 480px) {
+  .modalContent {
+    min-width: unset;
+    width: 100%;
+    gap: 16px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 10px;
+
+    button {
+      width: 100%;
+    }
+  }
+
+  .title {
+    font-size: 20px;
+  }
+}

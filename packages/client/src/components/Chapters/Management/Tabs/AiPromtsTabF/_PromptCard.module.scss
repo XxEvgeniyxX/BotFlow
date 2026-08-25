@@ -1,0 +1,42 @@
+.leftSide {
+  height: 100%;
+  display: flex;
+  align-items: baseline;
+  margin-left: 15px;
+  padding-top: 12px;
+  width: calc(100% - 115px);
+
+  div {
+    max-width: 100%;
+    overflow-y: hidden;
+    flex-shrink: 0; 
+    min-width: 0;   
+    .title {
+      color: var(--text-primary);
+      font-size: 20px;
+      font-weight: 400;
+      text-wrap: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+  
+  .description {
+    margin-left: 10px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    -webkit-user-select: none;
+  }
+}
+.rightSide {
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+
+  button {
+    margin-right: 5px;
+  }
+}

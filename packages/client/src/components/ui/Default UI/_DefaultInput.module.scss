@@ -1,0 +1,34 @@
+.input {
+  border-radius: 5px;
+  padding: 7px;
+  font-size: 16px;
+  color: var(black);
+  text-align: center;
+  transition: all 0.1s ease;
+
+  &::placeholder {
+    color: var(--colorText2);
+  }
+}
+.Valid {
+  background-color: white;
+  border: var(--borderThin);
+  
+  &:focus {
+    border: 1px solid var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(0, 65, 218, 0.078);
+  }
+}
+.notValid {
+  background-color: rgb(255, 244, 244);
+  border: 1px solid rgb(255, 86, 86);
+
+  &:focus {
+    border: 1px solid rgb(255, 86, 86);
+    box-shadow: 0 0 0 3px rgba(218, 0, 11, 0.078);
+  }
+}
+.disabled {
+  background-color: var(--color-border-default);
+  color: grey;
+}

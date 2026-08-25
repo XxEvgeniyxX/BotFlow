@@ -1,0 +1,223 @@
+.chain {
+  display: flex;
+  align-items: center;
+  height: 110px;
+  background: white;
+  border: 1px solid var(--color-border-default);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+
+  &:hover {
+    border-color: var(--color-border-hover);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  }
+}
+
+.chainIncomplete {
+  border: 2px dashed rgb(255, 180, 180);
+  background: rgba(255, 240, 240, 0.5);
+
+  &:hover {
+    border-color: rgb(255, 150, 150);
+  }
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex: 1;
+  overflow-x: auto;
+  padding: 16px 20px;
+}
+
+.step {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  align-items: center;
+  height: 80px;
+  width: 20%;
+  padding-right: 5px;
+  gap: 12px;
+  min-width: 160px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  position: relative;
+  background: rgb(247, 247, 247);
+  border: 1px solid rgb(221, 221, 221);
+  flex-shrink: 0;
+  overflow-x: hidden;
+
+  &.active {
+    .stepNumber {
+      background: var(--primary-blue);
+      color: white;
+    }
+  }
+  &.inactive {
+    border-color: rgb(230, 230, 230);
+    opacity: 0.7;
+
+    .stepNumber {
+      background: rgb(200, 200, 200);
+      color: white;
+    }
+
+    &:hover {
+      opacity: 0.9;
+      border-color: rgb(200, 200, 200);
+    }
+  }
+
+  &:hover:not(.stepFinal) {
+    background: rgb(236, 236, 236);
+  }
+  & * {
+    -webkit-user-select: none;
+  }
+}
+.stepSkeleton {
+  height: 80px;
+  width: 23%;
+  padding-right: 5px;
+}
+
+.stepNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 100%;
+  border-top-left-radius: inherit;
+  border-bottom-left-radius: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+  background: var(--primary-blue);
+  color: white;
+
+  .step:hover:not(.stepFinal) & {
+    width: 5px;
+    color: rgba(0, 0, 0, 0);
+  }
+}
+
+.stepFinal {
+  cursor: default;
+
+  &.inactive {
+    border-color: rgb(230, 230, 230);
+    background: rgb(247, 247, 247);
+    opacity: 0.7;
+    .stepNumber {
+      background: rgb(200, 200, 200);
+      color: white;
+    }
+  }
+  &.active {
+    border-color: rgb(80, 200, 120);
+    background: rgb(240, 250, 240);
+    .stepNumber {
+      background: rgb(80, 200, 120);
+      color: white;
+    }
+  }
+
+  &:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}
+
+.stepContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+
+.stepTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 0;
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+}
+
+.stepValue {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.arrow {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: rgb(200, 200, 200);
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: rgb(170, 170, 170);
+  }
+}
+
+.deleteWrapper {
+  display: flex;
+  justify-content: start;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.deleteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  color: var(--color-button-border3);
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: rgb(255, 235, 235);
+    color: var(--text-error);
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  svg {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

@@ -1,0 +1,11 @@
+.contentWrapper {
+  background-color: var(--bg-main);
+  min-height: 100vh;
+  padding-inline: 20px;
+  padding-bottom: 50px;
+}
+.header {
+  border-bottom: var(--borderThin);
+  @include h2;
+  padding-block: 25px
+}

@@ -1,0 +1,14 @@
+.WorkSpace {
+  background-color: white;
+  flex: 1;
+  height: 100vh;
+  height: 100dvh;
+
+  @media (min-width: 770px) {
+    width: calc(100vw - 210px);
+  }
+}
+.AccountsSkeleton, .BotConstructorSkeleton{
+  width: 90%;
+  
+}

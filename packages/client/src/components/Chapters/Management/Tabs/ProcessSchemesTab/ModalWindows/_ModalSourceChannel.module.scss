@@ -1,0 +1,30 @@
+.modalContent {
+  @include modalContent;
+  max-width: 600px;
+  gap: 0px;
+}
+.buttons {
+  @include modalButtons;
+  margin-top: 10px
+}
+.title {
+  @include modalTitle_1;
+  margin-bottom: 20px
+}
+.subTitle {
+  @include modalSubTitle;
+}
+.scrollArea {
+  overflow-y: scroll;
+  max-height: 200px
+}
+.channelInfoBlock {
+  display: flex;
+  margin-top: 10px;
+  align-items: center;
+  gap: 10px;
+}
+.icon {
+  width: 40px;
+  height: 40px;
+}

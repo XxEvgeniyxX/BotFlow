@@ -1,0 +1,22 @@
+.animatedPath {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+.animatedDash {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  animation: dashMove linear infinite;
+}
+
+.reverse {
+  animation-direction: reverse;
+}
+
+@keyframes dashMove {
+  to {
+    stroke-dashoffset: var(--dash-offset);
+  }
+}

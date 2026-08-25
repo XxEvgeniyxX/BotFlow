@@ -1,0 +1,24 @@
+.buttonWrapper {
+  @include flex-center;
+  position: relative;
+
+  button {
+    @include button-with-icon;
+    .icon {
+      transform-origin: center;
+      box-sizing: content-box;
+      padding: 15%;
+    }
+  }
+  &:not(.disabled) button {
+    .icon:hover {
+      transform: scale(1.1);
+    }
+  }
+  &.disabled button {
+    &:active {
+      transform: scale(1);
+    }
+  }
+}
+

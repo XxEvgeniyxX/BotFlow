@@ -1,0 +1,672 @@
+$border-radius: 12px;
+$transition: all 0.3s ease;
+
+.wrapper {
+  height: 100vh;
+  overflow-y: scroll;
+}
+.mainPage {
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--text-primary2);
+  background: var(--bg-main);
+  min-height: 100vh;
+
+  @media (max-width: 500px) {
+    padding: 0 15px 0;
+  }
+}
+
+// Hero секция
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  padding: 60px 0 80px;
+  align-items: center;
+
+  @media (max-width: 870px) {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 40px 0 60px;
+  }
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: 40px;
+  }
+}
+
+.highlight {
+  background: linear-gradient(135deg, var(--primary-blue2), rgb(100, 150, 230));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: 16px;
+  }
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 8px;
+  padding-top: 20px;
+  border-top: 2px solid rgba(41, 96, 204, 0.1);
+
+  @media (max-width: 480px) {
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.statNumber {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--primary-blue2);
+}
+
+.statLabel {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+
+.heroVisual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.demoPreview {
+  background: var(--bg-dark);
+  border-radius: $border-radius;
+  padding: 24px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(15, 15, 26, 0.3);
+  border: 1px solid rgba(41, 96, 204, 0.2);
+
+  @media (max-width: 400px) {
+    padding: 24px 0px;
+  }
+}
+
+.previewHeader {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+
+  .previewDot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ff5f57;
+
+    &:nth-child(2) {
+      background: #ffbd2e;
+    }
+
+    &:nth-child(3) {
+      background: #28c840;
+    }
+  }
+
+  @media (max-width: 400px) {
+    margin-left: 20px;
+  }
+}
+
+// Табы
+.TabSwitcher {
+  margin-bottom: 30px;
+}
+
+// Контент
+.content {
+  min-height: 400px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Overview
+.presentation {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  .presentationGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .presentationCard {
+    background: white;
+    padding: 28px;
+    border-radius: $border-radius;
+    box-shadow: var(--shadow);
+    transition: $transition;
+
+    &:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-3px);
+    }
+
+    h3 {
+      font-size: 18px;
+      margin: 0 0 12px 0;
+      color: var(--text-primary2);
+    }
+
+    p {
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        padding: 5px 0;
+        color: var(--text-secondary);
+        line-height: 1.6;
+
+        &::before {
+          content: "▸ ";
+          color: var(--primary-blue2);
+          font-weight: 700;
+        }
+      }
+    }
+  }
+
+  .roadmap {
+    background: white;
+    padding: 28px;
+    border-radius: $border-radius;
+    box-shadow: var(--shadow);
+
+    h3 {
+      font-size: 18px;
+      margin: 0 0 20px 0;
+    }
+  }
+
+  .roadmapList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .roadmapItem {
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 12px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: var(--bg-main);
+    transition: $transition;
+
+    &:hover {
+      transform: translateX(4px);
+    }
+
+    &.completed {
+      border-left: 4px solid #00b894;
+    }
+
+    &.in-progress {
+      border-left: 4px solid #fdcb6e;
+    }
+
+    &.planned {
+      border-left: 4px solid rgba(41, 95, 204, 0.516);
+      opacity: 0.7;
+    }
+
+    .statusIcon {
+      display: flex;
+      align-items: center;
+      font-size: 16px;
+    }
+
+    .roadmapText {
+      font-size: 15px;
+      color: var(--text-primary2);
+    }
+
+    .typeTag {
+      font-size: 12px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      color: rgba(0, 0, 0, 0.7);
+      margin-left: auto;
+    }
+  }
+
+  @media (max-width: 500px) {
+    .roadmap {
+      padding: 24px 12px;
+    }
+    .roadmapItem {
+      padding: 10px 2px 10px 16px;
+    }
+    .presentationCard {
+      padding: 24px 16px;
+    }
+  }
+}
+
+// Технологии
+.tech {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  .techGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  .techCard {
+    background: white;
+    padding: 22px;
+    border-radius: $border-radius;
+    box-shadow: var(--shadow);
+    transition: $transition;
+    height: 100%;
+
+    h4 {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin: 0 0 14px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+    }
+  }
+
+  .techTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .techTag {
+    background: rgba(41, 96, 204, 0.08);
+    color: var(--primary-blue2);
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: $transition;
+    cursor: default;
+
+    &:hover {
+      background: var(--primary-blue2);
+      color: white;
+    }
+  }
+
+  .techNote {
+    text-align: center;
+    padding: 14px;
+    background: rgba(41, 96, 204, 0.04);
+    border-radius: $border-radius;
+    color: var(--text-secondary);
+    font-size: 15px;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  @media (hover: hover) {
+    .techCardWrapper:hover .techCard {
+        box-shadow: var(--shadow-hover);
+        transform: translateY(-3px);
+    }
+  }
+}
+
+// Инструкция
+.guide {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  .guideSteps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .guideStep {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    background: white;
+    padding: 24px;
+    border-radius: $border-radius;
+    box-shadow: var(--shadow);
+    transition: $transition;
+
+    &:hover {
+      box-shadow: var(--shadow-hover);
+    }
+
+    @media (max-width: 480px) {
+      flex-direction: column;
+      align-items: stretch;
+      padding: 20px;
+    }
+  }
+  .stepContent {
+    flex: 1;
+
+    h4 {
+      font-size: 17px;
+      color: var(--text-primary2);
+      margin: 0 0 6px 0;
+    }
+
+    p {
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .codeBlock {
+      background: var(--bg-dark);
+      border-radius: 8px;
+      padding: 10px 16px;
+      margin: 8px 0 12px 0;
+
+      pre {
+        color: #e4e4e4;
+        font-size: 14px;
+        font-family: "Fira Code", "Monaco", monospace;
+        margin: 0;
+        overflow-x: auto;
+
+        code {
+          color: #98c379;
+        }
+      }
+    }
+  }
+  .stepHeader {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: baseline;
+  }
+
+  .stepNumber {
+    width: 36px;
+    height: 36px;
+    background: var(--primary-blue2);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .screenshotPlaceholder {
+    margin-top: 12px;
+    width: fit-content;
+  }
+
+  .screenshotBox {
+    background: var(--bg-main);
+    border: 2px dashed rgba(41, 96, 204, 0.2);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  @media (max-width: 500px) {
+    .screenshotBox {
+      padding: 10px;
+    }
+  }
+}
+
+// Обзор функционала
+.overviewSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 10px 0;
+
+  .overviewTitle {
+    font-size: 28px;
+    margin: 0 0 8px 0;
+    color: var(--text-primary2);
+    text-align: center;
+  }
+
+  // Видео сетка
+  .videoGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+
+    @media (max-width: 900px) {
+      grid-template-columns: repeat(2, 1fr);
+      width: 90%;
+    }
+
+    @media (max-width: 600px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .videoItem {
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    overflow: hidden;
+    background: white;
+    border-radius: $border-radius;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    transition: all 0.1s ease;
+
+    &:hover {
+      box-shadow: var(--shadow-hover);
+      transform: scale(1.01);
+      .previewContainer {
+        filter: brightness(1);
+      }
+    }
+
+    .previewContainer {
+      flex: 3;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: black;
+      filter: brightness(0.7);
+      transition: all 0.1s ease;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+    }
+
+    .videoCaption {
+      flex: 1;
+      min-height: 0;
+      padding: 12px 16px;
+      margin: 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-primary2);
+      text-align: center;
+      background: rgba(41, 96, 204, 0.04);
+      border-top: 1px solid rgba(41, 96, 204, 0.08);
+      align-content: center;
+    }
+  }
+
+  // Скриншоты
+  .screenshots {
+    .screenshotsTitle {
+      font-size: 22px;
+      margin: 0 0 20px 0;
+      color: var(--text-primary2);
+      text-align: center;
+    }
+
+    .screenshotGrid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: $border-radius;
+        box-shadow: var(--shadow);
+        transition: $transition;
+        background: white;
+        object-fit: contain;
+        cursor: pointer;
+      }
+    }
+  }
+
+  @media (hover: hover) {
+    .screenshotGrid img:hover {
+      box-shadow: var(--shadow-hover);
+      transform: scale(1.02);
+    }
+  }
+}
+
+// Контакты
+.feedback {
+  margin-top: 60px;
+  padding: 32px 40px;
+  background: white;
+  border-radius: $border-radius;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(41, 96, 204, 0.06);
+
+  .feedbackContent {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+
+    p {
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin: 0 0 20px 0;
+    }
+  }
+
+  .contactLinks {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .contactLinkWrapper {
+    position: relative;
+  }
+  .contactLink {
+    display: block;
+    position: relative;
+    padding: 8px 20px 8px 44px;
+    background: var(--bg-main);
+    color: var(--text-primary2);
+    text-decoration: none;
+    border-radius: $border-radius;
+    transition: $transition;
+    font-weight: 500;
+    font-size: 15px;
+
+  }
+
+  @media (max-width: 500px) {
+    padding: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+
+    .feedbackContent p {
+      margin: 0 0 10px 0;
+    }
+    .contactLinks {
+      gap: 6px;
+    }
+  }
+  @media (hover: hover) {
+    .contactLinkWrapper:hover .contactLink {
+      background: var(--primary-blue2);
+      color: white;
+      transform: translateY(-2px);
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "compilerOptions": {
+    // File Layout
+    // "rootDir": "./src",
+    // "outDir": "./dist",
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "nodenext",
+    "target": "esnext",
+    // For nodejs:
+    // "lib": ["esnext"],
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // Other Outputs
+    "sourceMap": false,
+    "declaration": false,
+    "declarationMap": false,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "allowJs": true,
+    "outDir": "./dist",
+    "rootDir": "./core",
+    "paths": {
+      "@/*": ["./core/*"], 
+      "@scripts/*": ["./core/scripts/*"],
+      "@service/*": ["./core/scripts/server/Service/*"],
+      "@controllers/*": ["./core/scripts/server/Controllers/*"],
+      "@storage/*": ["./core/scripts/server/Storage/*"]
+    }
+  },
+  "include": ["core/**/*.ts", "core/**/*.js"], 
+  "exclude": ["node_modules", "dist"]
+}

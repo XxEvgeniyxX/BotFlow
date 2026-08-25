@@ -1,0 +1,91 @@
+.container {
+  width: 100%;
+  height: 50px;
+  margin-block: 5px;
+  display: flex;
+
+  border: var(--borderThin);
+  border-radius: 10px;
+  background-color: white;
+}
+.channel {
+  display: flex;
+  align-items: center;
+}
+.skeletons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+.titleSkeleton {
+  height: 25px;
+  width: 200px;
+}
+.error {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  margin-top: auto;
+  margin-bottom: 5px;
+  margin-right: 10px;
+  max-width: 30%;
+
+  p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  @include error-text;
+}
+.icon {
+  margin-block: 5px;
+  margin-left: 15px;
+  margin-right: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.channelInfo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "a b"
+    "c c";
+
+  p {
+    align-self: end;
+  }
+}
+.title {
+  @include h3;
+  grid-area: a;
+  font-size: 20px;
+  margin-right: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lastUpdate {
+  grid-column: 1/-1;
+  grid-area: c;
+  @include h3;
+  font-size: 10px;
+}
+.channelId {
+  @include h3;
+  grid-area: b;
+  font-size: 14px;
+}
+.buttonsContainer{
+  display: flex;
+
+  .refreshButton {
+    align-self: center;
+    margin-right: 5px;
+  }
+  .deleteButton {
+    align-self: center;
+    margin-right: 10px;
+  }  
+}

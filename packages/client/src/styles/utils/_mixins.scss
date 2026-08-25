@@ -1,0 +1,106 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@mixin h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+@mixin h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #2c3e50;
+}
+@mixin h4 {
+  font-size: 12px;
+  font-weight: 400;
+  color: #455b72;
+}
+@mixin input1 {
+  border-radius: 5px;
+  background-color: white;
+  border: var(--borderThin);
+  padding: 7px;
+  font-size: 16px;
+  color: var(black);
+  text-align: center;
+  transition: all 0.1s ease;
+
+  &:focus {
+    border: 1px solid var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(0, 65, 218, 0.078);
+  }
+
+  &::placeholder {
+    color: var(--colorText2);
+  }
+}
+@mixin button-with-icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-border-default);
+  border-radius: 30%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: var(--text-secondary);
+  padding: 0;
+
+  &:active {
+    transform: scale(0.95);
+  }
+  svg {
+    transition: transform 0.2s ease;
+  }
+  &:hover {
+    border-color: var(--color-border-hover);
+  }
+}
+@mixin thin-hover-border {
+  border: var(--borderThin);
+  &:hover {
+    border-color: var(--color-border-hover);
+  }
+}
+@mixin error-text {
+  color: var(--text-error);
+  
+}
+
+// Компоненты модалок
+@mixin modalContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 420px;
+  padding: 4px 0;
+}
+@mixin modalTitle_1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+  letter-spacing: -0.3px;
+}
+@mixin modalSubTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-subtitle);
+  margin: 4px 0 2px 0;
+  letter-spacing: -0.2px;
+}
+@mixin modalButtons {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 12px;
+  padding-top: 20px;
+  border-top: var(--borderThin);
+}

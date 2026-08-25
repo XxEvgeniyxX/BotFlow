@@ -1,0 +1,172 @@
+.graphContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 0 8px 0;
+  width: 100%;
+  min-width: 290px;
+}
+
+.level {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.nodesRow {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.sourceNode {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.3s ease;
+  font-weight: 500;
+  cursor: default;
+
+  &:hover {
+    background: rgba(41, 96, 204, 0.15);
+    border-color: #2960cc4d;
+    transform: scale(1.05);
+    color: rgba(255, 255, 255, 0.95);
+  }
+}
+
+.targetNode {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.3s ease;
+  font-weight: 500;
+  cursor: default;
+
+  &:hover {
+    background: rgba(0, 184, 148, 0.15);
+    border-color: #00b8944d;
+    transform: translateY(-2px);
+    color: rgba(255, 255, 255, 0.95);
+  }
+}
+.pathContainer {
+  height: 30px;
+  max-width: 300px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.centerNode {
+  display: flex;
+  justify-content: center;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.appNode {
+  display: flex;
+  background: linear-gradient(
+    135deg,
+    rgba(41, 96, 204, 0.25),
+    rgba(41, 96, 204, 0.08)
+  );
+  padding: 12px 28px 18px 62px;
+  border-radius: 10px;
+  color: var(--primary-blue2);
+  font-size: 18px;
+  font-weight: 700;
+  border: 2px solid rgba(41, 96, 204, 0.4);
+  box-shadow: 0 0 40px rgba(41, 96, 204, 0.12);
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+  transform-style: preserve-3d;
+
+  .firstSide,
+  .secondSide {
+    backface-visibility: hidden;
+  }
+
+  .secondSide {
+    display: none;
+    position: absolute;
+    transform: rotateY(180deg);
+    width: 0px;
+    height: 0px;
+
+    .headText {
+      font-family: monospace;
+      position: absolute;
+      font-size: 14px;
+      z-index: 120;
+      color: rgb(45, 67, 133);
+    }
+  }
+}
+
+.arrowSvg {
+  width: 100%;
+  max-width: 300px;
+  height: 40px;
+  display: block;
+  margin: 0 auto;
+
+  path {
+    stroke-dasharray: 200;
+    stroke-dashoffset: 200;
+    animation: drawLine 1.2s ease forwards;
+  }
+
+  polygon {
+    opacity: 0;
+    animation: fadeIn 0.6s ease 1s forwards;
+  }
+}
+
+// Анимация для линий
+@keyframes drawLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+// Для разных задержек анимации
+.arrowSvg {
+  path:nth-child(1) {
+    animation-delay: 0.2s;
+  }
+  path:nth-child(2) {
+    animation-delay: 0.3s;
+  }
+  path:nth-child(3) {
+    animation-delay: 0.4s;
+  }
+  path:nth-child(4) {
+    animation-delay: 0.6s;
+  }
+  path:nth-child(5) {
+    animation-delay: 0.8s;
+  }
+  path:nth-child(6) {
+    animation-delay: 0.9s;
+  }
+  path:nth-child(7) {
+    animation-delay: 1s;
+  }
+}

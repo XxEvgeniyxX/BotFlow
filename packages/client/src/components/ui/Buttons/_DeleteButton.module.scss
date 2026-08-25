@@ -1,0 +1,18 @@
+.buttonWrapper {
+  @include flex-center;
+  position: relative;
+
+  button {
+    @include button-with-icon;
+
+    .trashIcon {
+      transform-origin: center;
+      box-sizing: content-box;
+      padding: 15%;
+
+      &:hover {
+        transform: scale(1.1);
+      }
+    }
+  }
+}

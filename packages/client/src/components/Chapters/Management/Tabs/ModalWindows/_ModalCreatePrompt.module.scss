@@ -1,0 +1,36 @@
+.modalContent {
+  @include modalContent;
+  gap: 0;
+}
+.title {
+  @include modalTitle_1;
+}
+.subTitle {
+  @include modalSubTitle;
+  margin-top: 10px
+}
+.buttons {
+  @include modalButtons;
+}
+.DefaultInput {
+  width: 250px;
+}
+.Radio {
+  margin-top: 10px;
+  width: 250px;
+}
+.DefaultTextArea {
+  height: 150px;
+}
+.checkboxArea {
+  width: 100%;
+  display: flex;
+  align-items: start;
+  margin-block: 10px;
+  .checkBox {
+    margin-right: 5px;
+  }
+  p {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,106 @@
+.ChannelBlock {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+  border: var(--borderThin);
+  border-radius: 20px;
+  min-width: 855px;
+  transition: all 0.2s ease;
+
+  ul {
+    display: flex;
+    flex-direction: row;
+  }
+  &:hover {
+    border-color: var(--color-border-hover);
+  }
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+
+  h3 {
+    font-size: 30px;
+  }
+}
+.leftGroup {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex: 1;
+  min-width: 100px;
+
+  h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 80%;
+  }
+  .channelName {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    &.filled {
+      background: rgba(47, 112, 241, 0.08);
+      color: var(--primary-blue);
+    }
+    &.empty {
+      background: rgba(255, 80, 80, 0.1);
+      color: rgb(233, 60, 60);
+    }
+  }
+}
+.leftGroupSkeleton{
+  width: 300px;
+}
+.rightGroup {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+
+  .addButton {
+    height: 40px;
+
+    .plusIcon {
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1;
+    }
+  }
+}
+.schemesContainer {
+  overflow: hidden;
+  transition: all 0.5s ease;
+
+  &div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+.border {
+  border-bottom: 1px solid rgb(60, 60, 60);
+  margin-block: 20px;
+}
+.chainsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.chainsContainerSkeleton{
+  width: 100%;
+}
