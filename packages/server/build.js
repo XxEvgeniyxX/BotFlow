@@ -76,5 +76,4 @@ await build({
     `,
   },
 });
-rmSync('core/resources.cjs', { force: true });
 console.log("✅ Все файлы упакованы");

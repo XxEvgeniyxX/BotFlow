@@ -36,42 +36,43 @@ const roadmap: RoadmapItem[] = [
 const techStack = {
     frontend: ['React 19.1', 'TypeScript', 'SCSS', 'antd', 'CI/CD'],
     stateManagement: ['React Context', 'Zustand'],
-    backend: ['Node.js', 'Express', 'GramJs'],
+    backend: ['Node.js', 'Express', 'GramJs', 'TypeScript'],
     ai: ['openai'],
 };
 const guideSteps = [
-{
-    step: 1,
-    title: 'Запуск серверной части',
-    code: 'npm run test',
-    description: 'Скачай и запусти BotFlow.exe, или запусти проект в IDE',
-},
-{
-    step: 2,
-    title: 'Запуск клиентской части',
-    description: 'Запусти проект в IDE',
-    screenshot: './step2.png',
-    imgStyles: {maxWidth: "300px"}
-},
-{
-    step: 3,
-    title: 'Telegram App configuration',
-    description: 'Открой сайт https://my.telegram.org/, раздел API development tools, создай новый app',
-    screenshot: './step3.png',
-    imgStyles: {width: 'clamp(300px, 100%, 500px)'}
-},
-{
-    step: 4,
-    title: 'Добавление аккаунта',
-    description: 'Вводи apiId apiHash и сканируй qr-код в аккаунте телеграма',
-    screenshot: './step4.png',
-    imgStyles: {width: 'clamp(300px, 100%, 500px)'}
-},
-{
-    step: 5,
-    title: 'Запуск бота',
-    description: 'Нажимай кнопку "Войти в аккаунт" (может потребоваться VPN). Каналы, которые есть на аккаунте, автоматически добавятся в "Обработанные"',
-},
+    {
+        step: 1,
+        title: 'Запуск серверной части',
+        code: 'npm run dev',
+        description: 'Скачай и запусти BotFlow.exe, или запусти проект в IDE',
+    },
+    {
+        step: 2,
+        title: 'Запуск клиентской части',
+        description: 'Запусти проект в IDE',
+        code: 'npm run dev',
+        screenshot: './step2.png',
+        imgStyles: {maxWidth: "300px"}
+    },
+    {
+        step: 3,
+        title: 'Telegram App configuration',
+        description: 'Открой сайт https://my.telegram.org/, раздел API development tools, создай новый app',
+        screenshot: './step3.png',
+        imgStyles: {width: 'clamp(300px, 100%, 500px)'}
+    },
+    {
+        step: 4,
+        title: 'Добавление аккаунта',
+        description: 'Вводи apiId apiHash и сканируй qr-код в аккаунте телеграма',
+        screenshot: './step4.png',
+        imgStyles: {width: 'clamp(300px, 100%, 500px)'}
+    },
+    {
+        step: 5,
+        title: 'Запуск бота',
+        description: 'Нажимай кнопку "Войти в аккаунт" (может потребоваться VPN). Каналы, которые есть на аккаунте, автоматически добавятся в "Обработанные"',
+    },
 ];
 const photos = {
     settings: { src: "./settings.png", alt: "настройки" },
@@ -338,7 +339,7 @@ export const MainPage = () => {
             </p>
             <div className={classes.contactLinks}>
                 <div className={classes.contactLinkWrapper}>
-                    <a href="mailto:your.email@example.com" className={classes.contactLink}>
+                    <a href="mailto:pereverzin.evgeniy2@yandex.ru" className={classes.contactLink}>
                         <SvgIcon iconName='email' width={24} left={12} top={6}/> 
                         Email
                     </a>
